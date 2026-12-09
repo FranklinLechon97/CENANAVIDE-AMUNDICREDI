@@ -1,0 +1,1 @@
+Extrae todos los archivos en una misma carpeta. Abre prueba_audio.html y presiona reproducir. Luego abre index.html. Para GitHub Pages sube index.html y musica_cena.mp3 juntos. El navegador puede bloquear el sonido automático hasta el primer clic.
